@@ -1,0 +1,9 @@
+# errores_sintacticos.txt — Entradas léxicamente válidas con errores de estructura gramatical
+# Prueba paréntesis no balanceados, separadores faltantes y operadores mal ubicados.
+
+SUMA(A1, B1
+POTENCIA(A1 2)
+SUMA(A1,)
+A1 + * B1
+(A1 + B1))
+SI(A1>0, 1, )

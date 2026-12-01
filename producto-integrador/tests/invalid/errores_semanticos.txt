@@ -1,0 +1,12 @@
+# errores_semanticos.txt — Entradas sintácticamente válidas con errores semánticos de aridad y rangos
+# Prueba rangos invertidos, límite de expansión, aridad incorrecta, división entre cero y uso de rangos.
+
+SUMA(B5:A1)
+SUMA(A1:Z100)
+SUMA()
+SI(A1>0, 1)
+POTENCIA(A1)
+A1 / 0
+A1:A3 + 5
+POTENCIA(A1:A3, 2)
+RAIZ(0 - 4)

@@ -1,0 +1,6 @@
+# calculo_financiero.txt — Fórmulas financieras y de precios en ExcelToJava
+# Demuestra operadores aritméticos, funciones matemáticas y condicionales.
+
+SI(subtotal >= 1000, REDONDEAR(subtotal * 0.85, 2), REDONDEAR(subtotal, 2))
+capital * POTENCIA(1 + tasa, periodos)
+REDONDEAR(SUMA(B1:B4) * 1.16, 2)

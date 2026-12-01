@@ -1,0 +1,9 @@
+# test03.txt — Entradas válidas adicionales: funciones matemáticas, conteo y potencia
+# Cada línea es una expresión independiente.
+
+RAIZ(A1)
+ABS(A1 - B1)
+REDONDEAR(A1, 2)
+ENTERO(3.75)
+CONTAR(A1:A4)
+(A1 + B1) ^ 2

@@ -1,0 +1,10 @@
+# test05.txt — Entradas válidas: precedencia de operadores, referencias mixtas y variables
+# Cada línea es una expresión independiente.
+
+2 + 3 * 4 ^ 2
+(2 + 3) * 4
+10 / 4 + 1.5
+SUMA($A$1:$B$2, C1, 10)
+MAX(A1, B1, C1) - MIN(A1, B1, C1)
+NO(Y(A1>0, B1<>0))
+precio * cantidad + impuesto

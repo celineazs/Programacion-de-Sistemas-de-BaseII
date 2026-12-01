@@ -1,0 +1,6 @@
+# evaluacion_academica.txt — Cálculo de promedios y dictámenes escolares
+# Demuestra condicionales anidados, operadores lógicos y concatenación.
+
+SI(PROMEDIO(A1:A4) >= 70, "Aprobado", "Reprobado")
+SI(Y(PROMEDIO(A1:A3) >= 90, asistencias >= 80), "Excelente", SI(PROMEDIO(A1:A3) >= 70, "Aprobado", "Reprobado"))
+CONCATENAR("Calificación final: ", REDONDEAR(PROMEDIO(A1:A4), 1))

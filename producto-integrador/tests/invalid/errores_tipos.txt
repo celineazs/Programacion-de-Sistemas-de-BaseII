@@ -1,0 +1,11 @@
+# errores_tipos.txt — Entradas sintácticamente válidas con incompatibilidad de tipos
+# Prueba operaciones entre tipos incompatibles, condiciones no booleanas y argumentos mal tipados.
+
+"Hola" + 5
+SI(A1+5, 1, 0)
+SI(A1>0, "Alto", 0)
+Y(A1+1, B1>0)
+NO(A1 + 2)
+A1 < B1 < C1
+REDONDEAR(A1, 1.5)
+POTENCIA("base", 2)

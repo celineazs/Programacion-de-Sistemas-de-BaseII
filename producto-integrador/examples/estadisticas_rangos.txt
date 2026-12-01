@@ -1,0 +1,7 @@
+# estadisticas_rangos.txt — Operaciones estadísticas sobre rangos de celdas
+# Demuestra expansión de rangos, referencias absolutas y conteo.
+
+MAX($A$1:$A$5) - MIN($A$1:$A$5)
+PROMEDIO(A1:B3)
+CONTAR(A1:B4)
+SI(CONTAR(A1:A3) > 0, SUMA(A1:A3) / CONTAR(A1:A3), 0)

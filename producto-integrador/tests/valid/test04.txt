@@ -1,0 +1,9 @@
+# test04.txt — Entradas válidas: fórmulas anidadas, condicionales encadenados y texto
+# Cada línea es una expresión independiente.
+
+SI(Y(A1>=70, B1>=80), "Aprobado", "Reprobado")
+SI(O(A1=0, B1=0), 0, A1 / B1)
+SI(A1>100, A1 * 0.9, SI(A1>50, A1 * 0.95, A1))
+CONCATENAR("Total: ", SUMA(A1:A3))
+REDONDEAR(PROMEDIO(A1:A4), 2)
+POTENCIA(RAIZ(A1) + ABS(B1), 2)
